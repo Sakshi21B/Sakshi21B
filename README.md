@@ -1,81 +1,79 @@
+# Hi 👋, I'm SAKSHI M BANDEKAR
 
-<!--
-Hi there 👋 Welcome to my GitHub profile!
--->
+### 💻 Developer | 🚀 Problem Solver | 🤖 AI & Web Enthusiast
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1000&color=F76E6E&background=FFFFFF00&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Sakshi+%F0%9F%91%8B;Welcome+to+my+interactive+GitHub+profile!;Happy+to+connect+and+collaborate+%F0%9F%92%AA" alt="Typing SVG" />
-</p>
+I'm a passionate developer who enjoys building useful applications, learning new technologies, and solving real-world problems through code.
 
----
-
-## 🚀 About Me
-
-- 🧑‍💻 Passionate developer | Lifelong learner
-- 🎓 Always exploring new tech, frameworks, and tools
-- 🤝 Open to collaboration and contributions
-- 📫 Reach me at: [sakshi21b@email.com](mailto:sakshi21b@email.com) <!-- Update with your email -->
+- 🔭 Currently working on **YOUR CURRENT PROJECT**
+- 🌱 Currently learning **YOUR CURRENT TECHNOLOGY**
+- 💬 Ask me about **Python, Java, JavaScript, Web Development**
+- 🎯 Goal: **Become a skilled software developer**
+- 📫 Reach me at bandekarsakshi17@gmail.com
 
 ---
 
 ## 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-<!-- Add or remove badges as per your stack -->
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Frameworks & Tools
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-## 📈 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Sakshi21B&theme=tokyonight&hide_border=true"/>
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api?username=Sakshi21B&show_icons=true&theme=tokyonight&hide_border=true" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sakshi21B&layout=compact&theme=tokyonight&hide_border=true"/>
+
+
+---
+
+
+
+## 📚 Currently Learning
+
+- 🔹 Data Structures & Algorithms
+- 🔹 Full-Stack Development
+- 🔹 Artificial Intelligence
+- 🔹 Machine Learning
+- 🔹 Cloud & DevOps
+
+---
+
+## 🎯 2026 Goals
+
+- 🚀 Building meaningful projects
+- 💻 Improve my DSA skills
+- 🤝 Contribute to Open Source
+- 🌐 Build a professional portfolio
+- 📈 Become a better software engineer
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+<a href="www.linkedin.com/in/sakshi-m-bandekar">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white"/>
+</a>
+
+<a href="mailto:bandekarsakshi17@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 </p>
 
 ---
 
-## ✨ Let's Connect!
+### 💡 "Code. Learn. Build. Repeat." 🚀
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/sakshi21b) <!-- Update with your LinkedIn -->
-[![Twitter](https://img.shields.io/badge/Twitter-blue?style=flat-square&logo=twitter)](https://twitter.com/sakshi21b) <!-- Update with your Twitter -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF6F61?style=flat-square&logo=google-chrome&logoColor=white)](https://your-portfolio.com) <!-- Update with your portfolio -->
-
----
-
-## 🎯 Fun & Interactive
-
-<details>
-  <summary>📊 My 2025 Goals</summary>
-  <ul>
-    <li>Contribute to open source every month</li>
-    <li>Build and launch 2+ side projects</li>
-    <li>Expand my network and collaborate with amazing devs</li>
-  </ul>
-</details>
-
-<details>
-  <summary>🎮 Random Fun Fact</summary>
-  <img src="https://readme-jokes.vercel.app/api?hideBorder" alt="Jokes Card" />
-</details>
-
----
-
-<p align="center">
-  <a href="https://github.com/Sakshi21B?tab=followers">
-    <img src="https://img.shields.io/github/followers/Sakshi21B?label=Follow%20Me&style=social" alt="GitHub Followers"/>
-  </a>
-  <br>
-  <b>⭐️ If you like my profile, consider starring some of my repositories!</b>
-</p>
-
-<!--
-✨ Profile README generated with ❤️ by GitHub Copilot
--->
+⭐ Thanks for visiting my profile!
