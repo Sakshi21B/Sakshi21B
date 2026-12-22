@@ -1,79 +1,164 @@
-# Hi 👋, I'm SAKSHI M BANDEKAR
+# 👋 Hello, World! I'm Sakshi Bandekar
 
-### 💻 Developer | 🚀 Problem Solver | 🤖 AI & Web Enthusiast
+### 💻 Aspiring Software Developer | Computer Science Engineering Student
 
-I'm a passionate developer who enjoys building useful applications, learning new technologies, and solving real-world problems through code.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Passionate+About+Technology;Building+Ideas+Into+Reality;Learning+%7C+Building+%7C+Growing;Always+Exploring+New+Possibilities" alt="Typing SVG" />
+</p>
 
-- 🔭 Currently working on **YOUR CURRENT PROJECT**
-- 🌱 Currently learning **YOUR CURRENT TECHNOLOGY**
-- 💬 Ask me about **Python, Java, JavaScript, Web Development**
-- 🎯 Goal: **Become a skilled software developer**
-- 📫 Reach me at bandekarsakshi17@gmail.com
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Frameworks & Tools
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-
-
-
----
-
-
-
-## 📚 Currently Learning
-
-- 🔹 Data Structures & Algorithms
-- 🔹 Full-Stack Development
-- 🔹 Artificial Intelligence
-- 🔹 Machine Learning
-- 🔹 Cloud & DevOps
-
----
-
-## 🎯 2026 Goals
-
-- 🚀 Building meaningful projects
-- 💻 Improve my DSA skills
-- 🤝 Contribute to Open Source
-- 🌐 Build a professional portfolio
-- 📈 Become a better software engineer
-
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-<a href="www.linkedin.com/in/sakshi-m-bandekar">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="YOUR_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white"/>
-</a>
-
-<a href="mailto:bandekarsakshi17@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Software%20Development-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-success?style=for-the-badge" />
 </p>
 
 ---
 
-### 💡 "Code. Learn. Build. Repeat." 🚀
+## 🌟 About Me
 
-⭐ Thanks for visiting my profile!
+I'm a Computer Science Engineering student with a strong interest in software development, programming, and emerging technologies.
+
+I enjoy transforming ideas into practical applications, exploring different technologies, and developing solutions that solve real-world problems.
+
+I'm continuously working on improving my technical skills through hands-on projects, experimentation, and learning.
+
+- 🎓 Computer Science Engineering Student.
+- 💻 Interested in Software Development and Application Development.
+- 🚀 Enjoy building practical projects and exploring new technologies.
+- 🧠 Passionate about problem-solving and continuous learning.
+- 🤝 Open to internships, collaborations, and professional opportunities.
+- 🎯 Working towards becoming a skilled software developer.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,java,js" />
+</p>
+
+### Web Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
+
+### Database & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode" />
+</p>
+
+*Note: Update these icons to include only the technologies you have actually used or can confidently work with.*
+
+---
+
+## 💼 My Projects
+
+### 🌐 01. dnAura
+
+A development project focused on creating a practical digital solution with an emphasis on functionality and user experience.
+
+**Project Highlights**
+- Application development and implementation.
+- Focus on usability and functionality.
+- Practical application of programming concepts.
+- Building and improving digital solutions.
+
+**Technologies Used:** Add your actual project technologies here.
+
+🔗 **Repository:** [Explore dnAura](YOUR_DNAURA_REPOSITORY_LINK)
+
+---
+
+### 🍽️ 02. Smart Restaurant Management System
+
+A restaurant management application designed to make restaurant operations more organized, efficient, and convenient through digital solutions.
+
+**Project Highlights**
+- Digital management of restaurant-related operations.
+- Simplified handling of restaurant activities.
+- Focus on improving operational efficiency.
+- User-friendly application interface.
+- Practical implementation of software development concepts.
+
+**Technologies Used:** Add your actual project technologies here.
+
+🔗 **Repository:** [Explore Smart Restaurant Management](YOUR_RESTAURANT_REPOSITORY_LINK)
+
+---
+
+## 💡 Areas of Interest
+
+- Software Engineering
+- Full-Stack Development
+- Web Application Development
+- Database Management
+- Problem Solving
+- Emerging Technologies
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+</p>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+## 🏆 My Developer Mindset
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Learn-Continuously-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Build-Practically-purple?style=flat-square" />
+  <img src="https://img.shields.io/badge/Grow-Consistently-green?style=flat-square" />
+</p>
+
+I believe that every project, challenge, and learning experience is an opportunity to become a better developer.
+
+My goal is to keep learning, build meaningful applications, and contribute to the world of technology.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always happy to connect with developers, recruiters, and people passionate about technology.
+
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" />
+</p>
+
+<p align="center">
+  <b>✨ Turning ideas into code, and code into impact. ✨</b>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! Happy Coding! 💙
+</p>
