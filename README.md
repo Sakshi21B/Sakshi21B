@@ -68,8 +68,7 @@ A development project focused on creating a practical digital solution with an e
 
 **Technologies Used:** Add your actual project technologies here.
 
-🔗 **Repository:** [Explore dnAura](YOUR_DNAURA_REPOSITORY_LINK)
-
+🔗 **Repository:** [Explore dnAura]https://github.com/Sakshi21B/DNAura.git
 ---
 
 ### 🍽️ 02. Smart Restaurant Management System
@@ -85,7 +84,7 @@ A restaurant management application designed to make restaurant operations more 
 
 **Technologies Used:** Add your actual project technologies here.
 
-🔗 **Repository:** [Explore Smart Restaurant Management](YOUR_RESTAURANT_REPOSITORY_LINK)
+🔗 **Repository:** [Explore Smart Restaurant Management]https://github.com/Sakshi21B/smart-restaurant-management.git
 
 ---
 
@@ -135,16 +134,16 @@ My goal is to keep learning, build meaningful applications, and contribute to th
 I'm always happy to connect with developers, recruiters, and people passionate about technology.
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="www.linkedin.com/in/sakshi-m-bandekar">
     <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:bandekarsakshi17@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/Sakshi21B">
     <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
